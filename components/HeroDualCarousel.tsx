@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import { FaFlag, FaHandshake } from 'react-icons/fa';
 
 // ==========================================
-// HERO SECTION - Kenya's Hope 2027
+// HERO SECTION - Jirani Mzalendo Asili Party
 // Split layout: Content left, Video right on desktop
 // Video below content on mobile
 // ==========================================
@@ -34,7 +34,7 @@ export default function HeroDualCarousel() {
               transition={{ delay: 0.3 }}
               className="text-4xl sm:text-5xl md:text-6xl font-bold text-[#0F172A] leading-tight mb-4"
             >
-              KENYA&apos;S HOPE <span className="text-[#1E3A8A]">2027</span>
+              JIRANI MZALENDO <span className="text-[#1E3A8A]">ASILI PARTY</span>
             </motion.h1>
 
             {/* Accent line */}

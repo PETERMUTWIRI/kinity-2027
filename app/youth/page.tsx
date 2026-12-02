@@ -64,10 +64,10 @@ The JIRANI MZALENDO ASILI PARTY has made a sacred pledge:
 
 This is not about politics. This is about justice.
 
-🔗 https://www.jengakenya.com/youth
+🔗 https://jiranimzalendo.com/youth
 📱 WhatsApp: +1 (203) 675-9354
 
-#GenZPower #JusticeForFallenHeroes #KenyasHope2027`
+#GenZPower #JusticeForFallenHeroes #JiraniMzalendoAsiliParty`
 );
 
 export default function YouthPage() {

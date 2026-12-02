@@ -17,7 +17,7 @@ export default function robots(): MetadataRoute.Robots {
         ],
       },
     ],
-    sitemap: 'https://www.jengakenya.com/sitemap.xml',
-    host: 'https://www.jengakenya.com',
+    sitemap: 'https://jiranimzalendo.com/sitemap.xml',
+    host: 'https://jiranimzalendo.com',
   };
 }

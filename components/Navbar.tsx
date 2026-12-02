@@ -257,7 +257,7 @@ export default function Navbar() {
                     <span className="block">ASILI PARTY</span>
                   </motion.p>
                   <p className="text-[9px] xs:text-xs text-slate-500 hidden sm:block font-medium tracking-wider uppercase">
-                    <span className="text-[#1E3A8A]">Kenya&apos;s Hope</span> 2027
+                    Kenya 2027
                   </p>
                 </div>
 
@@ -497,7 +497,7 @@ export default function Navbar() {
                     <div>
                       <p className="font-slogan text-sm text-[#1E3A8A]">JIRANI MZALENDO</p>
                       <p className="font-slogan text-sm text-[#1E3A8A]">ASILI PARTY</p>
-                      <p className="text-xs text-[#1E3A8A]">Kenya&apos;s Hope 2027</p>
+                      <p className="text-xs text-[#1E3A8A]">Kenya 2027</p>
                     </div>
                   </Link>
                   <motion.button

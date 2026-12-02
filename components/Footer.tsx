@@ -151,11 +151,11 @@ export default function Footer() {
                   JIRANI MZALENDO
                   <span className="block">ASILI PARTY</span>
                 </span>
-                <span className="text-sm text-[#1E3A8A]">Kenya&apos;s Hope 2027</span>
+                <span className="text-sm text-[#1E3A8A]">Kenya 2027</span>
               </div>
             </Link>
             <p className="text-white/70 mb-6 max-w-sm leading-relaxed">
-              Kenya&apos;s Hope. A movement for economic transformation, zero corruption, 
+              A movement for economic transformation, zero corruption,
               and a brighter future for all Kenyans. Committed to the service of Kenyans.
             </p>
             

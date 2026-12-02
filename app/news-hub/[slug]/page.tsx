@@ -184,7 +184,7 @@ export default async function NewsArticlePage({ params }: Props) {
   }
 
   // Get full URL for sharing
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.jengakenya.com';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://jiranimzalendo.com';
   const articleUrl = `${baseUrl}/news-hub/${post.slug}`;
 
   return (

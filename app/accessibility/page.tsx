@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: 'Our commitment to making political campaign content accessible to everyone. Learn about our WCAG 2.1 Level AA compliance and accessibility features.',
   keywords: ['accessibility', 'WCAG', 'screen reader', 'keyboard navigation', 'inclusive design', 'disability access'],
   alternates: {
-    canonical: 'https://www.jengakenya.com/accessibility',
+    canonical: 'https://jiranimzalendo.com/accessibility',
   },
   robots: {
     index: true,

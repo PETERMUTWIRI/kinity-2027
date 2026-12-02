@@ -11,10 +11,10 @@ export const metadata: Metadata = {
     description: 'Learn about the JIRANI MZALENDO ASILI PARTY and our mission to transform Kenya.',
     images: [
       {
-        url: '/images/about/party-overview.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'JIRANI MZALENDO ASILI PARTY - Kenya\'s Hope 2027',
+        url: '/isaac_kinity-logo.jpeg',
+        width: 784,
+        height: 784,
+        alt: 'JIRANI MZALENDO ASILI PARTY - Kenya 2027',
       },
     ],
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Our Movement | JIRANI MZALENDO ASILI PARTY',
     description: 'Learn about the JIRANI MZALENDO ASILI PARTY and our mission to transform Kenya.',
-    images: ['/images/about/party-overview.jpg'],
+    images: ['/isaac_kinity-logo.jpeg'],
   },
   alternates: {
     canonical: '/about',

@@ -6,7 +6,7 @@ import { FaCopy, FaCheck, FaWhatsapp, FaTwitter, FaFacebook, FaShareAlt } from '
 
 const captions = {
   whatsapp: [
-    `🇰🇪 *KENYA'S HOPE 2027*
+    `🇰🇪 *JIRANI MZALENDO ASILI PARTY*
 
 Dr. Isaac Newton Kinity has pledged to dismantle corruption within 2 years—or resign.
 
@@ -17,10 +17,10 @@ Dr. Isaac Newton Kinity has pledged to dismantle corruption within 2 years—or 
 
 This is not politics. This is a movement for our children's future.
 
-🌐 https://www.jengakenya.com
+🌐 https://jiranimzalendo.com
 📱 WhatsApp: +1 (203) 675-9354
 
-#KenyasHope2027`,
+#JiraniMzalendoAsiliParty`,
 
     `🗳️ *Your Vote is Your Voice*
 
@@ -28,7 +28,7 @@ The same politicians who have recycled through government for decades have broug
 
 Dr. Kinity is different. He survived poisoning and assassination attempts for standing with Kenyans.
 
-Join the movement: https://www.jengakenya.com`,
+Join the movement: https://jiranimzalendo.com`,
 
     `💚💛❤️ *47 Counties. One Dream.*
 
@@ -36,16 +36,16 @@ The JIRANI MZALENDO ASILI PARTY is building a Kenya where every citizen thrives�
 
 Dr. Kinity is in the USA, but his heart is with Kenya. Follow his latest messages and virtual town halls.
 
-👉 https://www.jengakenya.com/videos`,
+👉 https://jiranimzalendo.com/videos`,
   ],
   twitter: [
-    `🇰🇪 Kenya's Hope 2027. Dr. Isaac Newton Kinity: "Eliminate corruption in 2 years or resign." That's accountability. That's leadership. Join the movement → https://www.jengakenya.com #KenyasHope2027`,
-    `The old guard recycled themselves for decades. Dr. Kinity survived poisoning for speaking truth to power. Now he's running for President. This is our moment. 🗳️ https://www.jengakenya.com`,
-    `Economic transformation. Zero corruption. Universal healthcare. Education revolution. These aren't slogans—they're promises. Dr. Kinity's Vision 2027 → https://www.jengakenya.com/about/vision-2027`,
+    `🇰🇪 Jirani Mzalendo Asili Party 2027. Dr. Isaac Newton Kinity: "Eliminate corruption in 2 years or resign." That's accountability. That's leadership. Join the movement → https://jiranimzalendo.com #JiraniMzalendoAsiliParty`,
+    `The old guard recycled themselves for decades. Dr. Kinity survived poisoning for speaking truth to power. Now he's running for President. This is our moment. 🗳️ https://jiranimzalendo.com`,
+    `Economic transformation. Zero corruption. Universal healthcare. Education revolution. These aren't slogans—they're promises. Dr. Kinity's Vision 2027 → https://jiranimzalendo.com/about/vision-2027`,
   ],
   facebook: [
-    `🇰🇪 Kenya's Hope 2027 🇰🇪\n\nI believe in a Kenya where corruption is history, where our youth have jobs, where healthcare is a right, and where education is world-class.\n\nDr. Isaac Newton Kinity has dedicated 40+ years to this fight. Now he needs our support.\n\nJoin the JIRANI MZALENDO ASILI PARTY movement today:\n🌐 https://www.jengakenya.com\n📱 WhatsApp: +1 (203) 675-9354\n\n#KenyasHope2027 #DrKinity2027`,
-    `The difference between Dr. Kinity and career politicians?\n\nHe has already sacrificed his health and safety for Kenya. He has pledged to resign if he fails to eliminate corruption in 2 years.\n\nThat is the kind of servant leadership Kenya needs.\n\nLearn more: https://www.jengakenya.com`,
+    `🇰🇪 JIRANI MZALENDO ASILI PARTY 🇰🇪\n\nI believe in a Kenya where corruption is history, where our youth have jobs, where healthcare is a right, and where education is world-class.\n\nDr. Isaac Newton Kinity has dedicated 40+ years to this fight. Now he needs our support.\n\nJoin the JIRANI MZALENDO ASILI PARTY movement today:\n🌐 https://jiranimzalendo.com\n📱 WhatsApp: +1 (203) 675-9354\n\n#JiraniMzalendoAsiliParty #DrKinity2027`,
+    `The difference between Dr. Kinity and career politicians?\n\nHe has already sacrificed his health and safety for Kenya. He has pledged to resign if he fails to eliminate corruption in 2 years.\n\nThat is the kind of servant leadership Kenya needs.\n\nLearn more: https://jiranimzalendo.com`,
   ],
 };
 

@@ -61,7 +61,7 @@ Convert support into donations through seamless, multi-channel payment options.
 // - Dr. Kinity photo
 // - Article title/quote
 // - Campaign branding
-// - "Jengakenya.com" watermark
+// - Party-name watermark
 ```
 
 **Impact:** Professional-looking shares that drive clicks back to site.

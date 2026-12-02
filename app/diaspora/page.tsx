@@ -75,11 +75,11 @@ The JIRANI MZALENDO ASILI PARTY is not a collection of politicians. We are serva
 
 Your family at home is counting on you.
 
-Join us: https://www.jengakenya.com/diaspora
+Join us: https://jiranimzalendo.com/diaspora
 
 WhatsApp: +1 (203) 675-9354
 
-#KenyasHope2027 #DiasporaPower`
+#JiraniMzalendoAsiliParty #DiasporaPower`
 );
 
 export default function DiasporaPage() {
@@ -194,7 +194,7 @@ export default function DiasporaPage() {
 
             <div className="flex items-center gap-2 text-[#1E3A8A] font-semibold">
               <FaFlag className="w-5 h-5" />
-              <span>Kenya&apos;s Hope 2027</span>
+              <span>Kenya 2027</span>
             </div>
           </div>
         </div>

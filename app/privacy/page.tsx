@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: 'Learn how the JIRANI MZALENDO ASILI PARTY collects, uses, and protects your personal information. Our commitment to your privacy and data security.',
   keywords: ['privacy policy', 'data protection', 'GDPR', 'personal information', 'cookies', 'political campaign'],
   alternates: {
-    canonical: 'https://www.jengakenya.com/privacy',
+    canonical: 'https://jiranimzalendo.com/privacy',
   },
   robots: {
     index: true,

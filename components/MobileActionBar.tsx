@@ -26,7 +26,7 @@ export default function MobileActionBar() {
   }, []);
 
   const shareMessage = encodeURIComponent(
-    `🇰🇪 Kenya's Hope 2027\n\nDr. Isaac Newton Kinity is running for President. Join the movement!\n\n🌐 https://www.jengakenya.com\n📱 WhatsApp: +1 (203) 675-9354`
+    `🇰🇪 JIRANI MZALENDO ASILI PARTY\n\nDr. Isaac Newton Kinity is running for President. Join the movement!\n\n🌐 https://jiranimzalendo.com\n📱 WhatsApp: +1 (203) 675-9354`
   );
 
   const shareOptions = [
@@ -43,7 +43,7 @@ export default function MobileActionBar() {
           <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
         </svg>
       ),
-      href: `https://twitter.com/intent/tweet?text=${encodeURIComponent('🇰🇪 Kenya\'s Hope 2027. Dr. Isaac Newton Kinity for President. Join the movement!')}&url=https://www.jengakenya.com`,
+      href: `https://twitter.com/intent/tweet?text=${encodeURIComponent('🇰🇪 Jirani Mzalendo Asili Party 2027. Dr. Isaac Newton Kinity for President. Join the movement!')}&url=https://jiranimzalendo.com`,
       color: 'bg-black',
     },
     {
@@ -53,7 +53,7 @@ export default function MobileActionBar() {
           <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
         </svg>
       ),
-      href: `https://www.facebook.com/sharer/sharer.php?u=https://www.jengakenya.com`,
+      href: `https://www.facebook.com/sharer/sharer.php?u=https://jiranimzalendo.com`,
       color: 'bg-[#1877F2]',
     },
   ];
@@ -119,7 +119,7 @@ export default function MobileActionBar() {
       >
         <div className="flex items-center gap-3 max-w-lg mx-auto">
           <a
-            href="https://wa.me/12036759354?text=Hello%2C%20I%20want%20to%20join%20the%20National%20Vision%20Party%20movement"
+            href="https://wa.me/12036759354?text=Hello%2C%20I%20want%20to%20join%20Jirani%20Mzalendo%20Asili%20Party"
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-[#1E3A8A] text-white font-bold text-sm hover:bg-[#1E40AF] transition-colors"

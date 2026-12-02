@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const description = event.description?.slice(0, 160) || 'Join us for this campaign event with Dr. Isaac Newton Kinity.';
-  const canonicalUrl = `https://jengakenya.com/events/${event.slug}`;
+  const canonicalUrl = `https://jiranimzalendo.com/events/${event.slug}`;
 
   return {
     title: `${event.title} | Campaign Event`,
@@ -233,7 +233,7 @@ export default async function EventPage({ params }: PageProps) {
   }
 
   const isPast = new Date(event.startDate) < new Date();
-  const canonicalUrl = `https://jengakenya.com/events/${event.slug}`;
+  const canonicalUrl = `https://jiranimzalendo.com/events/${event.slug}`;
 
   // Structured data for SEO
   const jsonLd = {
@@ -258,12 +258,12 @@ export default async function EventPage({ params }: PageProps) {
     organizer: {
       '@type': 'Organization',
       name: 'JIRANI MZALENDO ASILI PARTY',
-      url: 'https://jengakenya.com',
+      url: 'https://jiranimzalendo.com',
     },
     performer: {
       '@type': 'Person',
       name: 'Dr. Isaac Newton Kinity',
-      url: 'https://jengakenya.com/about',
+      url: 'https://jiranimzalendo.com/about',
     },
   };
 

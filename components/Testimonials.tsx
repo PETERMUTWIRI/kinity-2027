@@ -23,7 +23,7 @@ const testimonials = [
     id: 3,
     name: 'Amina Hassan',
     role: 'Youth Leader, Mombasa',
-    content: 'The youth of Kenya are tired of recycled corrupt politicians. Dr. Kinity is the fresh start we need. Kenya\'s Hope 2027!',
+    content: 'The youth of Kenya are tired of recycled corrupt politicians. Dr. Kinity is the fresh start we need.',
     rating: 5,
   },
   {

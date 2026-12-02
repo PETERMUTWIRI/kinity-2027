@@ -23,24 +23,28 @@ const mediaResources = [
     title: 'High-Resolution Photos',
     description: 'Official campaign photos of Dr. Kinity for media use.',
     link: '/gallery',
+    download: false,
   },
   {
     icon: FaVideo,
     title: 'Campaign Videos',
     description: 'Speeches, rallies, and interview footage.',
     link: '/videos',
+    download: false,
   },
   {
     icon: FaNewspaper,
     title: 'Press Releases',
     description: 'Latest news and official statements.',
     link: '/news-hub',
+    download: false,
   },
   {
     icon: FaDownload,
-    title: 'Logo & Brand Assets',
-    description: 'Official JIRANI MZALENDO ASILI PARTY logos and campaign branding.',
-    link: '#',
+    title: 'Party Mark (SVG)',
+    description: 'Download the JIRANI MZALENDO ASILI PARTY mark.',
+    link: '/jmap-party-mark.svg',
+    download: true,
   },
 ];
 
@@ -163,11 +167,6 @@ export default function PressContent() {
                   </div>
                   
                   <div className="p-4 bg-white rounded-xl">
-                    <p className="text-sm text-slate-500 mb-1">Slogan</p>
-                    <p className="font-semibold text-[#0F172A]">&ldquo;Kenya&apos;s Hope - Committed to the Service of Kenyans&rdquo;</p>
-                  </div>
-                  
-                  <div className="p-4 bg-white rounded-xl">
                     <p className="text-sm text-slate-500 mb-1">Election Date</p>
                     <p className="font-semibold text-[#0F172A]">August 9, 2027</p>
                   </div>
@@ -198,7 +197,7 @@ export default function PressContent() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {mediaResources.map((resource, index) => (
               <ScrollReveal key={index} delay={index * 0.1}>
-                <Link href={resource.link} className="group block">
+                <Link href={resource.link} download={resource.download} className="group block">
                   <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-lg hover:border-[#1E3A8A]/30 transition-all h-full">
                     <div className="w-14 h-14 rounded-xl bg-[#1E3A8A]/10 flex items-center justify-center mb-4 group-hover:bg-[#1E3A8A] transition-colors">
                       <resource.icon className="w-7 h-7 text-[#1E3A8A] group-hover:text-white transition-colors" />

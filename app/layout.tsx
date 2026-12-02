@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   applicationName: "JIRANI MZALENDO ASILI PARTY",
   
   // Primary description
-  description: "JIRANI MZALENDO ASILI PARTY - Kenya's Hope 2027. Empowering communities and transforming lives through service and dedication.",
+  description: "JIRANI MZALENDO ASILI PARTY 2027. Empowering communities and transforming lives through service and dedication.",
   
   // Keywords for search engines
   keywords: [
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     'Dr Kinity',
     'JIRANI MZALENDO ASILI PARTY',
     'Kenya President 2027',
-    'Kenya\'s Hope',
+    'Jirani Mzalendo Asili Party Kenya 2027',
     'Kenyan Politics',
     'Anti-corruption Leader',
     'Economic Transformation Kenya',
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
   },
   
   // Canonical URL base
-  metadataBase: new URL('https://www.jengakenya.com'),
+  metadataBase: new URL('https://jiranimzalendo.com'),
   
   // Alternates
   alternates: {
@@ -103,9 +103,9 @@ export const metadata: Metadata = {
   
   // Open Graph - Social sharing
   openGraph: {
-    title: "JIRANI MZALENDO ASILI PARTY | Kenya's Hope 2027",
-    description: "Join the movement for a better Kenya. JIRANI MZALENDO ASILI PARTY - Committed to the service of Kenyans. Kenya's Hope 2027.",
-    url: 'https://www.jengakenya.com',
+    title: "JIRANI MZALENDO ASILI PARTY | Kenya 2027",
+    description: "Join the JIRANI MZALENDO ASILI PARTY movement for a better Kenya, committed to serving Kenyans.",
+    url: 'https://jiranimzalendo.com',
     siteName: "JIRANI MZALENDO ASILI PARTY 2027",
     locale: 'en_KE',
     type: 'website',
@@ -122,7 +122,7 @@ export const metadata: Metadata = {
   // Twitter Cards
   twitter: {
     card: 'summary_large_image',
-    title: "JIRANI MZALENDO ASILI PARTY | Kenya's Hope 2027",
+    title: "JIRANI MZALENDO ASILI PARTY | Kenya 2027",
     description: "Join the movement for a better Kenya. JIRANI MZALENDO ASILI PARTY - Committed to the service of Kenyans.",
     images: ['/isaac_kinity-logo.jpeg'],
     creator: '@JengaKenya',
@@ -156,7 +156,6 @@ export const metadata: Metadata = {
     'og:email': 'info@jengakenya.com',
     'og:phone_number': '+254 XXX XXX XXX',
     'political-party': "JIRANI MZALENDO ASILI PARTY",
-    'campaign-slogan': "Kenya's Hope",
     'election-year': '2027',
   },
 };
@@ -210,8 +209,8 @@ export default function RootLayout({
               name: 'Dr. Isaac Newton Kinity - JIRANI MZALENDO ASILI PARTY',
               alternateName: 'Kinity',
               description: "Presidential Candidate Kenya 2027. Committed to the service of Kenyans.",
-              url: 'https://www.jengakenya.com',
-              image: 'https://www.jengakenya.com/dr-kinity-profile.jpg',
+              url: 'https://jiranimzalendo.com',
+              image: 'https://jiranimzalendo.com/dr-kinity-profile.jpg',
               jobTitle: 'Presidential Candidate',
               worksFor: {
                 '@type': 'Organization',
@@ -238,12 +237,12 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'Organization',
               name: "JIRANI MZALENDO ASILI PARTY",
-              url: 'https://www.jengakenya.com',
-              logo: 'https://www.jengakenya.com/jmap-party-mark.svg',
+              url: 'https://jiranimzalendo.com',
+              logo: 'https://jiranimzalendo.com/jmap-party-mark.svg',
               description: "Official campaign organization for Dr. Isaac Newton Kinity's 2027 presidential bid.",
               foundingDate: '2024',
               politicalParty: 'JIRANI MZALENDO ASILI PARTY',
-              slogan: "Kenya's Hope - Committed to the Service of Kenyans",
+              slogan: "Committed to the Service of Kenyans",
               sameAs: [
                 'https://twitter.com/JengaKenya',
                 'https://facebook.com/Jengakenya',
