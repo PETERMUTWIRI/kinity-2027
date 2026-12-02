@@ -1,4 +1,4 @@
-// app/admin/DashboardContent.tsx - JENGAKENYA DASHBOARD
+// app/admin/DashboardContent.tsx - JIRANI MZALENDO ASILI PARTY DASHBOARD
 'use client';
 
 import useSWR from 'swr';

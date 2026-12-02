@@ -53,7 +53,7 @@ const config: Config = {
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',
         
-        // JENGAKENYA BRAND COLORS - Premium Political Palette
+        // JIRANI MZALENDO ASILI PARTY BRAND COLORS - Premium Political Palette
         kinity: {
           // Primary Deep Blue - Authority, trust, presidential dignity
           blue: {

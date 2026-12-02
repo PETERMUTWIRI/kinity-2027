@@ -3,11 +3,11 @@ import LeadershipContent from './LeadershipContent';
 import { BreadcrumbSchema } from '@/components/SchemaMarkup';
 
 export const metadata: Metadata = {
-  title: 'Leadership | JENGAKENYA',
-  description: 'Meet the leadership of the JENGAKENYA—a movement of servant-leaders committed to restoring Kenya\'s dignity through accountable, people-centered governance.',
-  keywords: ['JENGAKENYA', 'leadership', 'party structure', 'servant leadership', 'Kenya', 'Jengakenya'],
+  title: 'Leadership | JIRANI MZALENDO ASILI PARTY',
+  description: 'Meet the leadership of the JIRANI MZALENDO ASILI PARTY—a movement of servant-leaders committed to restoring Kenya\'s dignity through accountable, people-centered governance.',
+  keywords: ['JIRANI MZALENDO ASILI PARTY', 'leadership', 'party structure', 'servant leadership', 'Kenya', 'JIRANI MZALENDO ASILI PARTY'],
   openGraph: {
-    title: 'Leadership | JENGAKENYA',
+    title: 'Leadership | JIRANI MZALENDO ASILI PARTY',
     description: 'A movement of servant-leaders committed to restoring Kenya\'s dignity.',
     images: [{ url: '/images/president.jpeg', width: 1200, height: 630 }],
   },

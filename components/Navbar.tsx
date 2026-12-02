@@ -34,7 +34,7 @@ import {
 import NewsTicker from './NewsTicker';
 
 // ==========================================
-// JENGAKENYA - PREMIUM NAVIGATION
+// JIRANI MZALENDO ASILI PARTY - PREMIUM NAVIGATION
 // Authoritative, presidential design system
 // ==========================================
 
@@ -205,14 +205,14 @@ export default function Navbar() {
               <div className="flex-1 flex justify-center items-center gap-4">
                 <NewsTicker />
                 
-                {/* Pulsating NVT NEW Button */}
+                {/* Pulsating news button */}
                 <Link 
                   href="/news-hub"
                   className="hidden md:flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1E3A8A] text-white text-xs font-bold relative overflow-hidden group hover:bg-[#3B82F6] transition-colors"
                 >
                   {/* Pulsating effect */}
                   <span className="absolute inset-0 rounded-full bg-white/30 animate-ping" />
-                  <span className="relative">NVT NEW</span>
+                  <span className="relative">JMAP NEWS</span>
                 </Link>
               </div>
             </div>
@@ -241,8 +241,8 @@ export default function Navbar() {
                   className="relative w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-xl overflow-hidden shadow-md ring-2 ring-[#1E3A8A]/10 group-hover:ring-[#1E3A8A]/50 transition-all duration-300 flex-shrink-0"
                 >
                   <Image
-                    src="/Jengakenya-logo.jpg"
-                    alt="JENGAKENYA Logo"
+                    src="/jmap-party-mark.svg"
+                    alt="JIRANI MZALENDO ASILI PARTY Logo"
                     fill
                     className="object-cover"
                     priority
@@ -250,10 +250,11 @@ export default function Navbar() {
                 </motion.div>
                 <div className="block min-w-0">
                   <motion.p 
-                    className="font-headline text-[11px] xs:text-sm sm:text-base lg:text-xl leading-tight text-[#1E3A8A] group-hover:text-[#0F172A] transition-colors duration-300 whitespace-nowrap tracking-wide"
+                    className="font-headline text-[9px] xs:text-[10px] sm:text-sm lg:text-base leading-tight text-[#1E3A8A] group-hover:text-[#0F172A] transition-colors duration-300 tracking-wide"
                     style={{ fontWeight: 800 }}
                   >
-                    JENGAKENYA
+                    JIRANI MZALENDO
+                    <span className="block">ASILI PARTY</span>
                   </motion.p>
                   <p className="text-[9px] xs:text-xs text-slate-500 hidden sm:block font-medium tracking-wider uppercase">
                     <span className="text-[#1E3A8A]">Kenya&apos;s Hope</span> 2027
@@ -487,14 +488,15 @@ export default function Navbar() {
                   <Link href="/" className="flex items-center gap-3" onClick={() => setIsMobileMenuOpen(false)}>
                     <div className="relative w-12 h-12 rounded-xl overflow-hidden shadow-md">
                       <Image
-                        src="/Jengakenya-logo.jpg"
-                        alt="JENGAKENYA Logo"
+                        src="/jmap-party-mark.svg"
+                        alt="JIRANI MZALENDO ASILI PARTY Logo"
                         fill
                         className="object-cover"
                       />
                     </div>
                     <div>
-                      <p className="font-slogan text-lg text-[#1E3A8A]">JENGAKENYA</p>
+                      <p className="font-slogan text-sm text-[#1E3A8A]">JIRANI MZALENDO</p>
+                      <p className="font-slogan text-sm text-[#1E3A8A]">ASILI PARTY</p>
                       <p className="text-xs text-[#1E3A8A]">Kenya&apos;s Hope 2027</p>
                     </div>
                   </Link>
@@ -646,7 +648,7 @@ export default function Navbar() {
                   Committed to the Service of Kenyans
                 </p>
                 <p className="text-center text-xs text-white/60 mt-1">
-                  © 2025 JENGAKENYA
+                  © 2025 JIRANI MZALENDO ASILI PARTY
                 </p>
               </div>
             </motion.div>

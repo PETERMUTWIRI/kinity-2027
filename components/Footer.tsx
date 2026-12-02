@@ -27,7 +27,7 @@ import {
 } from 'react-icons/fa';
 
 // ==========================================
-// JENGAKENYA - PREMIUM FOOTER
+// JIRANI MZALENDO ASILI PARTY - PREMIUM FOOTER
 // Authoritative dark navy with gold accents
 // ==========================================
 
@@ -140,15 +140,16 @@ export default function Footer() {
                 className="relative w-16 h-16 rounded-2xl overflow-hidden shadow-lg ring-2 ring-[#1E3A8A]/30 group-hover:ring-[#1E3A8A]/60 transition-all duration-300"
               >
                 <Image
-                  src="/Jengakenya-logo.jpg"
-                  alt="JENGAKENYA"
+                  src="/jmap-party-mark.svg"
+                  alt="JIRANI MZALENDO ASILI PARTY"
                   fill
                   className="object-cover"
                 />
               </motion.div>
               <div>
-                <span className="font-slogan text-2xl text-white group-hover:text-[#1E3A8A] transition-colors block">
-                  JENGAKENYA
+                <span className="font-slogan text-base sm:text-lg text-white group-hover:text-[#1E3A8A] transition-colors block leading-tight">
+                  JIRANI MZALENDO
+                  <span className="block">ASILI PARTY</span>
                 </span>
                 <span className="text-sm text-[#1E3A8A]">Kenya&apos;s Hope 2027</span>
               </div>
@@ -340,7 +341,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-white/50 text-sm text-center md:text-left">
-              &copy; {currentYear} JENGAKENYA. All rights reserved.
+              &copy; {currentYear} JIRANI MZALENDO ASILI PARTY. All rights reserved.
             </p>
             <p className="text-white/40 text-sm flex items-center gap-2">
               Made with <FaHeart className="w-4 h-4 text-[#1E3A8A]" /> for Kenya

@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     url: 'https://www.jengakenya.com/videos',
     images: [
       {
-        url: '/Jengakenya-logo.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Dr. Isaac Newton Kinity Campaign Videos',
+        url: '/isaac_kinity-logo.jpeg',
+        width: 784,
+        height: 784,
+        alt: 'Dr. Isaac Newton Kinity, Jirani Mzalendo Asili Party Campaign Videos',
       },
     ],
   },

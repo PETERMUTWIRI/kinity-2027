@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   });
 
   if (!event) {
-    return { title: 'Event Not Found | JENGAKENYA' };
+    return { title: 'Event Not Found | JIRANI MZALENDO ASILI PARTY' };
   }
 
   const description = event.description?.slice(0, 160) || 'Join us for this campaign event with Dr. Isaac Newton Kinity.';
@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: `${event.title} | Campaign Event`,
     description,
-    keywords: ['Dr Isaac Newton Kinity', 'campaign event', 'Kenya 2027', 'JENGAKENYA', event.category, event.location],
-    authors: [{ name: 'JENGAKENYA' }],
+    keywords: ['Dr Isaac Newton Kinity', 'campaign event', 'Kenya 2027', 'JIRANI MZALENDO ASILI PARTY', event.category, event.location],
+    authors: [{ name: 'JIRANI MZALENDO ASILI PARTY' }],
     alternates: {
       canonical: canonicalUrl,
     },
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: event.title,
       description,
       url: canonicalUrl,
-      siteName: 'JENGAKENYA',
+      siteName: 'JIRANI MZALENDO ASILI PARTY',
       images: event.cover ? [
         {
           url: event.cover,
@@ -257,7 +257,7 @@ export default async function EventPage({ params }: PageProps) {
     },
     organizer: {
       '@type': 'Organization',
-      name: 'JENGAKENYA',
+      name: 'JIRANI MZALENDO ASILI PARTY',
       url: 'https://jengakenya.com',
     },
     performer: {

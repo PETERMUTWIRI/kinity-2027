@@ -31,7 +31,7 @@ const partyOrgans = [
 const leadershipValues = [
   {
     title: 'Servant Leadership',
-    content: 'We do not seek power to rule; we seek responsibility to serve. Every official in the JENGAKENYA is accountable to the people, not the other way around.',
+    content: 'We do not seek power to rule; we seek responsibility to serve. Every official in the JIRANI MZALENDO ASILI PARTY is accountable to the people, not the other way around.',
   },
   {
     title: 'Grassroots Democracy',
@@ -79,7 +79,7 @@ export default function LeadershipContent() {
           <ScrollReveal delay={0.2}>
             <div className="hr-gold-wide mx-auto mb-6" />
             <p className="text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto">
-              The JENGAKENYA is not a one-man show. It is a disciplined movement of servant-leaders 
+              The JIRANI MZALENDO ASILI PARTY is not a one-man show. It is a disciplined movement of servant-leaders
               united by a single mandate: to restore Kenya&apos;s dignity through accountable, people-centered governance.
             </p>
           </ScrollReveal>
@@ -109,7 +109,7 @@ export default function LeadershipContent() {
                     Dr. Isaac Newton <span className="heading-accent-gold">Kinity</span>
                   </h2>
                   <p className="text-slate-600 leading-relaxed mb-6">
-                    Presidential Candidate of the JENGAKENYA. A veteran governance activist with over 
+                    Presidential Candidate of the JIRANI MZALENDO ASILI PARTY. A veteran governance activist with over
                     40 years of sacrifice, poisoned for standing against corruption, and called to leadership by 
                     the people—not political cartels.
                   </p>

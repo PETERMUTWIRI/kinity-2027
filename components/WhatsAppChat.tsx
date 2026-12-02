@@ -7,7 +7,7 @@ import Image from 'next/image';
 
 // TODO: Replace with actual WhatsApp number when available
 const WHATSAPP_NUMBER = '12036759354'; // Campaign HQ WhatsApp
-const WHATSAPP_MESSAGE = 'Hello! I would like to learn more about JENGAKENYA and how I can support Dr. Kinity\'s campaign for 2027.';
+const WHATSAPP_MESSAGE = 'Hello! I would like to learn more about JIRANI MZALENDO ASILI PARTY and how I can support Dr. Kinity\'s campaign for 2027.';
 
 export default function WhatsAppChat() {
   const [isOpen, setIsOpen] = useState(false);
@@ -131,7 +131,7 @@ export default function WhatsAppChat() {
                   <div className="absolute bottom-0 right-0 w-3 h-3 bg-green-400 rounded-full border-2 border-white" />
                 </div>
                 <div className="flex-1">
-                  <h3 className="font-semibold text-white">JENGAKENYA Support</h3>
+                  <h3 className="font-semibold text-white">JIRANI MZALENDO ASILI PARTY Support</h3>
                   <p className="text-white/80 text-xs">Typically replies in minutes</p>
                 </div>
               </div>
@@ -151,7 +151,7 @@ export default function WhatsAppChat() {
                   </div>
                   <div className="bg-white rounded-2xl rounded-tl-sm p-3 shadow-sm max-w-[80%]">
                     <p className="text-sm text-slate-700">
-                      Hello! Welcome to JENGAKENYA. How can we help you today? 🇰🇪
+                      Hello! Welcome to JIRANI MZALENDO ASILI PARTY. How can we help you today? 🇰🇪
                     </p>
                     <span className="text-[10px] text-slate-400 mt-1 block">
                       {new Date().toLocaleTimeString('en-KE', { hour: '2-digit', minute: '2-digit' })}

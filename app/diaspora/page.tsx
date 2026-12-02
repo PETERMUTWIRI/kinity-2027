@@ -15,8 +15,8 @@ import {
 } from 'react-icons/fa';
 
 export const metadata: Metadata = {
-  title: 'Diaspora | JENGAKENYA',
-  description: 'Kenyans abroad - your voice, your vote, your Kenya matters. Join the JENGAKENYA movement from anywhere in the world.',
+  title: 'Diaspora | JIRANI MZALENDO ASILI PARTY',
+  description: 'Kenyans abroad - your voice, your vote, your Kenya matters. Join the JIRANI MZALENDO ASILI PARTY movement from anywhere in the world.',
   openGraph: {
     title: 'Kenyans in Diaspora: The Future is in Your Hands',
     description: 'You left Kenya seeking opportunity. Now help us build the Kenya you always dreamed of.',
@@ -48,7 +48,7 @@ const waysToHelp = [
   },
   {
     title: 'Diaspora Champion',
-    description: 'Organize fellow Kenyans in your city. Host meetups, fundraise, and build the JENGAKENYA movement locally.',
+    description: 'Organize fellow Kenyans in your city. Host meetups, fundraise, and build the JIRANI MZALENDO ASILI PARTY movement locally.',
     icon: FaHandshake,
     action: 'Become Champion',
     link: 'https://wa.me/12036759354?text=I%20want%20to%20be%20a%20Diaspora%20Champion%20in%20[Your%20City]'
@@ -67,7 +67,7 @@ const shareMessage = encodeURIComponent(
 
 You left seeking opportunity. Now help us build the Kenya we always dreamed of.
 
-The JENGAKENYA is not a collection of politicians. We are servants of the people. Dr. Isaac Newton Kinity has pledged to dismantle corruption in 2 years, not 20.
+The JIRANI MZALENDO ASILI PARTY is not a collection of politicians. We are servants of the people. Dr. Isaac Newton Kinity has pledged to dismantle corruption in 2 years, not 20.
 
 🗳️ You can vote from abroad
 💰 You can fund change
@@ -180,7 +180,7 @@ export default function DiasporaPage() {
               </div>
               <div>
                 <h3 className="font-bold text-[#0F172A] text-lg">A Message from Dr. Kinity</h3>
-                <p className="text-slate-500 text-sm">Presidential Candidate, JENGAKENYA</p>
+                <p className="text-slate-500 text-sm">Presidential Candidate, JIRANI MZALENDO ASILI PARTY</p>
               </div>
             </div>
             

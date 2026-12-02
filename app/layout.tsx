@@ -7,7 +7,7 @@ import BackToTop from '@/components/BackToTop';
 import ScrollToTop from '@/components/ScrollToTop';
 
 // ==========================================
-// JENGAKENYA - PRESIDENTIAL CAMPAIGN
+// JIRANI MZALENDO ASILI PARTY - PRESIDENTIAL CAMPAIGN
 // Root Layout with SEO Optimization
 // ==========================================
 
@@ -41,21 +41,21 @@ const oswald = Oswald({
 export const metadata: Metadata = {
   // Core title template - Shows in browser tab with favicon
   title: {
-    default: "JENGAKENYA",
-    template: "%s | JENGAKENYA",
+    default: "JIRANI MZALENDO ASILI PARTY",
+    template: "%s | JIRANI MZALENDO ASILI PARTY",
   },
   
   // Application name for installed PWA
-  applicationName: "JENGAKENYA",
+  applicationName: "JIRANI MZALENDO ASILI PARTY",
   
   // Primary description
-  description: "JENGAKENYA - Kenya's Hope 2027. Empowering communities and transforming lives through service and dedication.",
+  description: "JIRANI MZALENDO ASILI PARTY - Kenya's Hope 2027. Empowering communities and transforming lives through service and dedication.",
   
   // Keywords for search engines
   keywords: [
     'Isaac Newton Kinity',
     'Dr Kinity',
-    'JENGAKENYA',
+    'JIRANI MZALENDO ASILI PARTY',
     'Kenya President 2027',
     'Kenya\'s Hope',
     'Kenyan Politics',
@@ -69,9 +69,9 @@ export const metadata: Metadata = {
   ],
   
   // Authors and ownership
-  authors: [{ name: "JENGAKENYA" }],
-  creator: "JENGAKENYA",
-  publisher: "JENGAKENYA",
+  authors: [{ name: "JIRANI MZALENDO ASILI PARTY" }],
+  creator: "JIRANI MZALENDO ASILI PARTY",
+  publisher: "JIRANI MZALENDO ASILI PARTY",
   
   // Format detection
   formatDetection: {
@@ -88,35 +88,33 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   
-  // Icons - Using JENGAKENYA Logo (Jengakenya-logo.jpg)
+  // Icons
   icons: {
     icon: [
-      { url: '/Jengakenya-logo.jpg', sizes: '32x32', type: 'image/jpeg' },
-      { url: '/Jengakenya-logo.jpg', sizes: '16x16', type: 'image/jpeg' },
+      { url: '/jmap-party-mark.svg', sizes: '32x32', type: 'image/svg+xml' },
+      { url: '/jmap-party-mark.svg', sizes: '16x16', type: 'image/svg+xml' },
     ],
-    shortcut: '/Jengakenya-logo.jpg',
-    apple: [
-      { url: '/Jengakenya-logo.jpg', sizes: '180x180', type: 'image/jpeg' },
-    ],
+    shortcut: '/jmap-party-mark.svg',
+    apple: [{ url: '/jmap-party-mark.svg', sizes: '180x180' }],
     other: [
-      { rel: 'apple-touch-icon-precomposed', url: '/Jengakenya-logo.jpg' },
+      { rel: 'apple-touch-icon-precomposed', url: '/jmap-party-mark.svg' },
     ],
   },
   
   // Open Graph - Social sharing
   openGraph: {
-    title: "JENGAKENYA | Kenya's Hope 2027",
-    description: "Join the movement for a better Kenya. JENGAKENYA - Committed to the service of Kenyans. Kenya's Hope 2027.",
+    title: "JIRANI MZALENDO ASILI PARTY | Kenya's Hope 2027",
+    description: "Join the movement for a better Kenya. JIRANI MZALENDO ASILI PARTY - Committed to the service of Kenyans. Kenya's Hope 2027.",
     url: 'https://www.jengakenya.com',
-    siteName: "JENGAKENYA 2027",
+    siteName: "JIRANI MZALENDO ASILI PARTY 2027",
     locale: 'en_KE',
     type: 'website',
     images: [
       {
-        url: '/Jengakenya-logo.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Dr. Isaac Newton Kinity - Kenya\'s Hope 2027',
+        url: '/isaac_kinity-logo.jpeg',
+        width: 784,
+        height: 784,
+        alt: 'Dr. Isaac Newton Kinity for Jirani Mzalendo Asili Party',
       },
     ],
   },
@@ -124,9 +122,9 @@ export const metadata: Metadata = {
   // Twitter Cards
   twitter: {
     card: 'summary_large_image',
-    title: "JENGAKENYA | Kenya's Hope 2027",
-    description: "Join the movement for a better Kenya. JENGAKENYA - Committed to the service of Kenyans.",
-    images: ['/Jengakenya-logo.jpg'],
+    title: "JIRANI MZALENDO ASILI PARTY | Kenya's Hope 2027",
+    description: "Join the movement for a better Kenya. JIRANI MZALENDO ASILI PARTY - Committed to the service of Kenyans.",
+    images: ['/isaac_kinity-logo.jpeg'],
     creator: '@JengaKenya',
     site: '@JengaKenya',
   },
@@ -157,7 +155,7 @@ export const metadata: Metadata = {
     'og:country-name': 'Kenya',
     'og:email': 'info@jengakenya.com',
     'og:phone_number': '+254 XXX XXX XXX',
-    'political-party': "JENGAKENYA",
+    'political-party': "JIRANI MZALENDO ASILI PARTY",
     'campaign-slogan': "Kenya's Hope",
     'election-year': '2027',
   },
@@ -209,7 +207,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Person',
-              name: 'Dr. Isaac Newton Kinity - JENGAKENYA',
+              name: 'Dr. Isaac Newton Kinity - JIRANI MZALENDO ASILI PARTY',
               alternateName: 'Kinity',
               description: "Presidential Candidate Kenya 2027. Committed to the service of Kenyans.",
               url: 'https://www.jengakenya.com',
@@ -217,7 +215,7 @@ export default function RootLayout({
               jobTitle: 'Presidential Candidate',
               worksFor: {
                 '@type': 'Organization',
-                name: "JENGAKENYA",
+                name: "JIRANI MZALENDO ASILI PARTY",
               },
               address: {
                 '@type': 'PostalAddress',
@@ -239,13 +237,12 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
-              name: "JENGAKENYA",
-              alternateName: "Kenya's Hope",
+              name: "JIRANI MZALENDO ASILI PARTY",
               url: 'https://www.jengakenya.com',
-              logo: 'https://www.jengakenya.com/logo.png',
+              logo: 'https://www.jengakenya.com/jmap-party-mark.svg',
               description: "Official campaign organization for Dr. Isaac Newton Kinity's 2027 presidential bid.",
               foundingDate: '2024',
-              politicalParty: 'Independent',
+              politicalParty: 'JIRANI MZALENDO ASILI PARTY',
               slogan: "Kenya's Hope - Committed to the Service of Kenyans",
               sameAs: [
                 'https://twitter.com/JengaKenya',

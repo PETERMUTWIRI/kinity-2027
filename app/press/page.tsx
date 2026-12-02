@@ -3,13 +3,13 @@ import PressContent from './PressContent';
 import { BreadcrumbSchema } from '@/components/SchemaMarkup';
 
 export const metadata: Metadata = {
-  title: 'Press | JENGAKENYA',
-  description: 'Media resources, press releases, and contact information for journalists covering the JENGAKENYA and Dr. Isaac Newton Kinity\'s 2027 presidential campaign.',
+  title: 'Press | JIRANI MZALENDO ASILI PARTY',
+  description: 'Media resources, press releases, and contact information for journalists covering the JIRANI MZALENDO ASILI PARTY and Dr. Isaac Newton Kinity\'s 2027 presidential campaign.',
   keywords: ['press', 'media', 'press kit', 'journalists', 'interviews', 'Kenya', 'campaign'],
   openGraph: {
-    title: 'Press | JENGAKENYA',
+    title: 'Press | JIRANI MZALENDO ASILI PARTY',
     description: 'Media resources and press contact for the 2027 presidential campaign.',
-    images: [{ url: '/Jengakenya-logo.jpg', width: 1200, height: 630 }],
+    images: [{ url: '/isaac_kinity-logo.jpeg', width: 784, height: 784 }],
   },
   alternates: { canonical: '/press' },
 };

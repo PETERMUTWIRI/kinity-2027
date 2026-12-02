@@ -12,7 +12,7 @@ const pressReleases = [
   },
   {
     date: 'February 2025',
-    title: 'JENGAKENYA Unveils Vision 2027 Manifesto',
+    title: 'JIRANI MZALENDO ASILI PARTY Unveils Vision 2027 Manifesto',
     excerpt: 'Comprehensive policy document outlines plans for economic transformation, zero corruption, universal healthcare, and education revolution.',
   },
 ];
@@ -39,7 +39,7 @@ const mediaResources = [
   {
     icon: FaDownload,
     title: 'Logo & Brand Assets',
-    description: 'Official JENGAKENYA logos and campaign branding.',
+    description: 'Official JIRANI MZALENDO ASILI PARTY logos and campaign branding.',
     link: '#',
   },
 ];
@@ -69,7 +69,7 @@ export default function PressContent() {
           <ScrollReveal delay={0.2}>
             <p className="text-xl text-white/80 leading-relaxed max-w-3xl mx-auto">
               Resources for journalists, media professionals, and content creators covering 
-              the JENGAKENYA and Dr. Isaac Newton Kinity&apos;s 2027 presidential campaign.
+              the JIRANI MZALENDO ASILI PARTY and Dr. Isaac Newton Kinity&apos;s 2027 presidential campaign.
             </p>
           </ScrollReveal>
         </div>
@@ -159,7 +159,7 @@ export default function PressContent() {
                   
                   <div className="p-4 bg-white rounded-xl">
                     <p className="text-sm text-slate-500 mb-1">Party</p>
-                    <p className="font-semibold text-[#0F172A]">JENGAKENYA</p>
+                    <p className="font-semibold text-[#0F172A]">JIRANI MZALENDO ASILI PARTY</p>
                   </div>
                   
                   <div className="p-4 bg-white rounded-xl">

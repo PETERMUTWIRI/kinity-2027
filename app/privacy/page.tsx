@@ -4,8 +4,8 @@ import { BreadcrumbSchema } from '@/components/SchemaMarkup';
 
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | JENGAKENYA',
-  description: 'Learn how the JENGAKENYA collects, uses, and protects your personal information. Our commitment to your privacy and data security.',
+  title: 'Privacy Policy | JIRANI MZALENDO ASILI PARTY',
+  description: 'Learn how the JIRANI MZALENDO ASILI PARTY collects, uses, and protects your personal information. Our commitment to your privacy and data security.',
   keywords: ['privacy policy', 'data protection', 'GDPR', 'personal information', 'cookies', 'political campaign'],
   alternates: {
     canonical: 'https://www.jengakenya.com/privacy',
@@ -43,7 +43,7 @@ export default function PrivacyPolicyPage() {
             <div className="prose prose-lg max-w-none text-brand-text/80">
               
               <p className="text-xl text-brand-text/70 mb-8">
-                The JENGAKENYA is committed to protecting your privacy. This Privacy Policy explains 
+                The JIRANI MZALENDO ASILI PARTY is committed to protecting your privacy. This Privacy Policy explains
                 how we collect, use, and safeguard your personal information when you visit our 
                 website, make donations, sign up to volunteer, or register for events.
               </p>
@@ -173,7 +173,7 @@ export default function PrivacyPolicyPage() {
                 practices, please contact us:
               </p>
               <div className="bg-white rounded-xl p-6 mt-4 shadow-sm">
-                <p className="mb-1"><strong>JENGAKENYA</strong></p>
+                <p className="mb-1"><strong>JIRANI MZALENDO ASILI PARTY</strong></p>
                 <p className="mb-1">Email: <a href="mailto:info@jengakenya.com" className="text-brand-dark hover:underline">info@jengakenya.com</a></p>
                 <p>General Inquiries: <a href="mailto:info@jengakenya.com" className="text-brand-dark hover:underline">info@jengakenya.com</a></p>
               </div>

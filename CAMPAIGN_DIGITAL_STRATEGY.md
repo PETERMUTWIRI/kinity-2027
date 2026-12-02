@@ -1,4 +1,4 @@
-# JENGAKENYA - Digital Campaign Strategy
+# JIRANI MZALENDO ASILI PARTY - Digital Campaign Strategy
 ## Implementation Roadmap
 
 **Last Updated:** March 2026  

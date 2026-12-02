@@ -1,4 +1,4 @@
-// Utility functions for JENGAKENYA
+// Utility functions for JIRANI MZALENDO ASILI PARTY
 
 import { type ClassValue, clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
