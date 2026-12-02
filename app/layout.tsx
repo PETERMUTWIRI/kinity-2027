@@ -91,14 +91,12 @@ export const metadata: Metadata = {
   // Icons
   icons: {
     icon: [
-      { url: '/jmap-party-mark.svg', sizes: '32x32', type: 'image/svg+xml' },
-      { url: '/jmap-party-mark.svg', sizes: '16x16', type: 'image/svg+xml' },
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon.ico', sizes: 'any' },
     ],
-    shortcut: '/jmap-party-mark.svg',
-    apple: [{ url: '/jmap-party-mark.svg', sizes: '180x180' }],
-    other: [
-      { rel: 'apple-touch-icon-precomposed', url: '/jmap-party-mark.svg' },
-    ],
+    shortcut: '/favicon.ico',
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
   },
   
   // Open Graph - Social sharing
@@ -238,7 +236,7 @@ export default function RootLayout({
               '@type': 'Organization',
               name: "JIRANI MZALENDO ASILI PARTY",
               url: 'https://jiranimzalendo.com',
-              logo: 'https://jiranimzalendo.com/jmap-party-mark.svg',
+              logo: 'https://jiranimzalendo.com/jmap-party-symbol.png',
               description: "Official campaign organization for Dr. Isaac Newton Kinity's 2027 presidential bid.",
               foundingDate: '2024',
               politicalParty: 'JIRANI MZALENDO ASILI PARTY',

@@ -41,9 +41,9 @@ const mediaResources = [
   },
   {
     icon: FaDownload,
-    title: 'Party Mark (SVG)',
-    description: 'Download the JIRANI MZALENDO ASILI PARTY mark.',
-    link: '/jmap-party-mark.svg',
+    title: 'Party Symbol (PNG)',
+    description: 'Download the JIRANI MZALENDO ASILI PARTY symbol.',
+    link: '/jmap-party-symbol.png',
     download: true,
   },
 ];

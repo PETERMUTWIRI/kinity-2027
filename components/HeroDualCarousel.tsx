@@ -1,13 +1,14 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { FaFlag, FaHandshake } from 'react-icons/fa';
 
 // ==========================================
 // HERO SECTION - Jirani Mzalendo Asili Party
-// Split layout: Content left, Video right on desktop
-// Video below content on mobile
+// Split layout: Content left, campaign image right on desktop
+// Campaign image below content on mobile
 // ==========================================
 
 export default function HeroDualCarousel() {
@@ -94,15 +95,16 @@ export default function HeroDualCarousel() {
           </motion.div>
         </div>
 
-        {/* RIGHT SIDE — Video (below on mobile, right on desktop) */}
-        <div className="w-full lg:w-[45%] lg:absolute lg:right-0 lg:top-0 lg:h-full">
-          <div className="relative w-full aspect-video lg:aspect-auto lg:h-full">
-            <iframe
-              src="https://www.youtube.com/embed/BqPibiAzqIk?autoplay=1&mute=1&loop=1&playlist=BqPibiAzqIk&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
-              title="Campaign Background Video"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              className="absolute inset-0 w-full h-full rounded-none"
-              style={{ pointerEvents: 'none', border: 'none' }}
+        {/* RIGHT SIDE — Campaign image (below on mobile, right on desktop) */}
+        <div className="w-full aspect-square bg-white lg:w-[45%] lg:absolute lg:right-0 lg:top-0 lg:h-full lg:aspect-auto flex items-center justify-center">
+          <div className="relative w-full h-full lg:h-auto lg:aspect-square">
+            <Image
+              src="/IMG-20261201-WA0000.jpg"
+              alt="Jirani Mzalendo Asili Party candidate Dr. Isaac N. Kinity for President of Kenya 2027"
+              fill
+              priority
+              sizes="(max-width: 1023px) 100vw, 45vw"
+              className="object-contain"
             />
           </div>
         </div>
